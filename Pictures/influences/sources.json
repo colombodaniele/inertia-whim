@@ -1,0 +1,282 @@
+[
+  {
+    "name": "The Cure",
+    "local": "Pictures/influences/the-cure.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://i.scdn.co/image/7ca743e822b80133971ccf5c70fcbd77a4f4f508",
+    "status": "current URL OK"
+  },
+  {
+    "name": "My Bloody Valentine",
+    "local": "Pictures/influences/my-bloody-valentine.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.nme.com/wp-content/uploads/2024/11/MBV%402000x1270.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Slowdive",
+    "local": "Pictures/influences/slowdive.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://npr.brightspotcdn.com/91/ab/af4c1f6b494494b10a694e20e421/slowdive-by-ingridpop-5198.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Depeche Mode",
+    "local": "Pictures/influences/depeche-mode.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://i.scdn.co/image/2ec1d1c7a48df4244f0ba708eafd28b7afa6166b",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Cocteau Twins",
+    "local": "Pictures/influences/cocteau-twins.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.nme.com/wp-content/uploads/2024/07/cocteau-twins%402000x1270-696x442.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Beach House",
+    "local": "Pictures/influences/beach-house.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://subpop-wysiwyg.s3.amazonaws.com/uploads%2F1495041497941-BeachHouse_2017_promo_ShawnBrackbill_DSC4554_600-72.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Mogwai",
+    "local": "Pictures/influences/mogwai.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://thequietus.com/app/uploads/2024/03/Mogwai_1657817603.png",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Blonde Redhead",
+    "local": "Pictures/influences/blonde-redhead.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.brooklynvegan.com/wp-content/uploads/2023/05/08/attachment-Blonde-Redhead-by-Charles-Billot.jpeg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "DIIV",
+    "local": "Pictures/influences/diiv.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://cdn.fs.thecreativeindependent.com/y4l0oWswTU6jtHYFoDvb",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Siouxsie and the Banshees",
+    "local": "Pictures/influences/siouxsie-and-the-banshees.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.udiscovermusic.com/wp-content/uploads/2022/10/SIOUXSIE-THE-BANSHEES-GettyImages-84901602.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "The Smiths",
+    "local": "Pictures/influences/the-smiths.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://chorus.fm/wp-content/uploads/2016/06/the-smiths.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "The Cranberries",
+    "local": "Pictures/influences/the-cranberries.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://media.hotpress.com/uploads/2018/11/06144435/Cranber2-1022x1024.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "The Jesus and Mary Chain",
+    "local": "Pictures/influences/the-jesus-and-mary-chain.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://images.squarespace-cdn.com/content/v1/5c87e14a2727be3ec00e25fd/1710950004884-TDQ4PQXKXKO83RDW3VEG/JAMCPromoPhotosNov23HiRes-3.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "The Stone Roses",
+    "local": "Pictures/influences/the-stone-roses.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://assets.vogue.com/photos/5891fa0b186d7c1b6493c827/master/w_2560%2Cc_limit/00-Stone-Roses.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Ride",
+    "local": "Pictures/influences/ride.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://i.scdn.co/image/ab6761610000e5eb958d509c00ca0257c95071e1",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Black Rebel Motorcycle Club",
+    "local": "Pictures/influences/black-rebel-motorcycle-club.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://v13.net/wp-content/uploads/black_rebel_motorcycle_club_by_tessa_angus.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Lush",
+    "local": "Pictures/influences/lush.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.lightfromadeadstar.org/Reunion/Lush-band-2016-Press-Photo.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Swervedriver",
+    "local": "Pictures/influences/swervedriver.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.kexp.org/media/filer_public_thumbnails/filer_public/77/3f/773f3dcb-0545-4759-ad8c-1abaa7cc0df2/swervedriver-photo-by-alan-lawrence.jpg__800x500_q85_crop_subject_location-473%2C195_subsampling-2_upscale.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Just Mustard",
+    "local": "Pictures/influences/just-mustard.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://images.discovery-prod.axs.com/2022/01/just-mustard_01-11-22_90_61ddbd3126532.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Drab Majesty",
+    "local": "Pictures/influences/drab-majesty.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://gothdb-s3.ams3.cdn.digitaloceanspaces.com/band-images/a60a39244565cd542044376ae188ebfffe50716f45e7681219659b187c076672.jpeg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Soviet Soviet",
+    "local": "Pictures/influences/soviet-soviet.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://images.squarespace-cdn.com/content/v1/5b09e9ac506fbe8e21994dcf/1527411177135-9GVF2UFFAV4P0V0FZGME/0010219821_10.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "David Bowie",
+    "local": "Pictures/influences/david-bowie.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.fubiz.net/wp-content/uploads/2017/11/fubiz-david-bowie-tony-mcgee-photography-01-639x804.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Joy Division",
+    "local": "Pictures/influences/joy-division.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.gigslutz.co.uk/wp-content/uploads/2015/10/JoyDivision_GQ_13Aug12_rex_b.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Killing Joke",
+    "local": "Pictures/influences/killing-joke.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://i.scdn.co/image/6a7998abc8930dd07915199c69482adf8adb08a3",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Nine Inch Nails",
+    "local": "Pictures/influences/nine-inch-nails.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://assets.exclaim.ca/image/upload/v1703989385/nin_2.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Placebo",
+    "local": "Pictures/influences/placebo.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.nme.com/wp-content/uploads/2016/09/Placebo04PR251111.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Queens of the Stone Age",
+    "local": "Pictures/influences/queens-of-the-stone-age.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://festileaks.com/wp-content/uploads/2017/08/qotsa.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "The Smashing Pumpkins",
+    "local": "Pictures/influences/the-smashing-pumpkins.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://www.concierto.cl/wp-content/uploads/2023/10/The-Smashing-Pumpkins-jpeg.webp",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Deftones",
+    "local": "Pictures/influences/deftones.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://cdn.mos.cms.futurecdn.net/o7p2vbhmbAmFq6ghbwJenc.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Verdena",
+    "local": "Pictures/influences/verdena.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://shop.universalmusic.it/cdn/shop/files/VERDENA_2.jpg?format=webp&quality=80&v=1693900801&width=2000",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Failure",
+    "local": "Pictures/influences/failure.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://assets.blabbermouth.net/media/failureapril2026_638.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Warpaint",
+    "local": "Pictures/influences/warpaint.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://cdn.craft.cloud/3747bbfe-07db-499d-aa3d-b239ba21c062/assets/images/warpaint-2022-press-shot-2-credit-Mia-Kirby.jpg",
+    "status": "current URL OK"
+  },
+  {
+    "name": "Hum",
+    "local": "Pictures/influences/hum.webp",
+    "width": 900,
+    "height": 661,
+    "source": "https://www.northcoastcurrent.com/wp-content/uploads/2015/10/2015_10_beat_hum-900x661.jpg",
+    "status": "already local"
+  },
+  {
+    "name": "Gleemer",
+    "local": "Pictures/influences/gleemer.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://otherpeoplerecords.com/cdn/shop/files/Gleemer-webpromofinal_ddfb28b2-2a97-415d-bea6-138306b726fc_1080x.jpg?v=1640787263",
+    "status": "current URL OK"
+  },
+  {
+    "name": "The Sundays",
+    "local": "Pictures/influences/the-sundays.webp",
+    "width": 1600,
+    "height": 1067,
+    "source": "https://media.brooklynvegan.com/xxrzsfjkyw/uploads/2020/09/22/the-sundays1.jpg",
+    "status": "current URL OK"
+  }
+]
