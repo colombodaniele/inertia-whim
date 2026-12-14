@@ -971,13 +971,19 @@ body.is-landing-dragging .site-sections {
 .featured-photo img.gallery-image-ophelia-blue {
   /* Deterministic color grading of the original photo; never use generated facial details. */
   filter: grayscale(1) sepia(1) saturate(3) hue-rotate(155deg) brightness(0.85);
-  transform: scale(2);
+  transform: scale(1.75);
   transform-origin: center 60%;
 }
 
 .featured-photo img.gallery-image-richard {
   transform: translateX(5%) scale(1.6);
   transform-origin: center top;
+}
+
+/* Bring Dani closer while keeping his hat and keyboard in the frame. */
+.featured-photo img.gallery-image-dani {
+  transform: scale(1.2);
+  transform-origin: center 60%;
 }
 
 /* Keep Michal's face visible when the landscape photo is cropped to the gallery frame. */

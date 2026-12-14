@@ -12,14 +12,20 @@ for (const [member, name] of [
   ['Tony', 'IW_2026-10-24_Blue_Look_JR3A4554_V3.jpg'],
   ['Ophelia', 'IW_2026-10-24_Blue_Look_JR3A4457_V3.jpg'],
   ['Richard', 'IW_2026-10-24_Blue_Look_JR3A4609_V3.jpg'],
-  ['Dani', 'IW_2026-10-24_Blue_Look_JR3A4500_V3.jpg']
+  ['Dani', 'IW_2026-10-24_Blue_Look_JR3A4500_V3-keyboard-blue.webp']
 ]) {
   const path = `Pictures/optimized/${name}`;
   assert.ok(gallery.includes(`src="${path}" alt="${member}"`), `${member} card uses the requested photo`);
   const bytes = fs.readFileSync(path);
-  assert.equal(bytes[0], 0xff, `${member} asset starts with a JPEG marker`);
-  assert.equal(bytes[1], 0xd8, `${member} asset starts with a JPEG marker`);
-  assert.ok(bytes.length < 1024 * 1024, `${member} asset is under 1 MB`);
+  // Dani uses lossless WebP to preserve every pixel outside the keyboard selection.
+  if (name.endsWith('.webp')) {
+    assert.equal(bytes.toString('ascii', 8, 12), 'WEBP');
+    assert.ok(bytes.length < 2 * 1024 * 1024, `${member} lossless asset is under 2 MB`);
+  } else {
+    assert.equal(bytes[0], 0xff, `${member} asset starts with a JPEG marker`);
+    assert.equal(bytes[1], 0xd8, `${member} asset starts with a JPEG marker`);
+    assert.ok(bytes.length < 1024 * 1024, `${member} asset is under 1 MB`);
+  }
 }
 
 assert.match(styles, /gallery-image-michal\s*\{\s*object-position:\s*center top;/u);
