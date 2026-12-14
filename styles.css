@@ -967,6 +967,17 @@ body.is-landing-dragging .site-sections {
   object-fit: contain;
 }
 
+/* Tighten portraits without changing the source files or cropping their heads. */
+.featured-photo img.gallery-image-ophelia-blue {
+  transform: scale(1.3);
+  transform-origin: center 65%;
+}
+
+.featured-photo img.gallery-image-richard {
+  transform: translateX(3.5%) scale(1.3);
+  transform-origin: center top;
+}
+
 /* Keep Michal's face visible when the landscape photo is cropped to the gallery frame. */
 .featured-photo img.gallery-image-michal {
   object-position: center top;
