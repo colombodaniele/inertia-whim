@@ -33,7 +33,8 @@
     ['Verdena', 'https://images.weserv.nl/?url=https%3A%2F%2Fshop.universalmusic.it%2Fcdn%2Fshop%2Ffiles%2FVERDENA_2.jpg%3Fformat%3Dwebp%26quality%3D80%26v%3D1693900801%26width%3D2000&w=960&h=640&fit=cover&output=webp&q=80'],
     ['Failure', 'https://images.weserv.nl/?url=https%3A%2F%2Fassets.blabbermouth.net%2Fmedia%2Ffailureapril2026_638.jpg&w=960&h=640&fit=cover&output=webp&q=80'],
     ['Warpaint', 'https://images.weserv.nl/?url=https%3A%2F%2Fcdn.craft.cloud%2F3747bbfe-07db-499d-aa3d-b239ba21c062%2Fassets%2Fimages%2Fwarpaint-2022-press-shot-2-credit-Mia-Kirby.jpg&w=960&h=640&fit=cover&output=webp&q=80'],
-    ['Hum', 'https://images.weserv.nl/?url=https%3A%2F%2Fwww.northcoastcurrent.com%2Fwp-content%2Fuploads%2F2015%2F10%2F2015_10_beat_hum-900x661.jpg&w=960&h=640&fit=cover&output=webp&q=80'],
+    // Keep this existing photo local because the external image proxy returns 404.
+    ['Hum', 'Pictures/influences/hum.webp'],
     ['Gleemer', 'https://images.weserv.nl/?url=https%3A%2F%2Fotherpeoplerecords.com%2Fcdn%2Fshop%2Ffiles%2FGleemer-webpromofinal_ddfb28b2-2a97-415d-bea6-138306b726fc_1080x.jpg%3Fv%3D1640787263&w=960&h=640&fit=cover&output=webp&q=80'],
     ['The Sundays', 'https://images.weserv.nl/?url=https%3A%2F%2Fmedia.brooklynvegan.com%2Fxxrzsfjkyw%2Fuploads%2F2020%2F09%2F22%2Fthe-sundays1.jpg&w=960&h=640&fit=cover&output=webp&q=80']
   ];
@@ -44,9 +45,11 @@
   track.innerHTML = references.map(([name, image]) => {
     // Keep a compact default, but offer a sharper derivative for the enlarged desktop card.
     const highResolutionImage = image.replace('&w=960&h=640&fit=cover&output=webp&q=80', '&w=1600&h=1067&fit=cover&output=webp&q=85');
+    // Local Hum photo has one native 900px version; avoid a fictitious larger candidate.
+    const sources = image.startsWith('Pictures/') ? `${image} 900w` : `${image} 960w, ${highResolutionImage} 1600w`;
     return `
       <article class="reference-card carousel-card" data-carousel-card>
-        <img src="${image}" srcset="${image} 960w, ${highResolutionImage} 1600w" sizes="(max-width: 820px) 66vw, 540px" alt="" width="960" height="640" loading="lazy" decoding="async">
+        <img src="${image}" srcset="${sources}" sizes="(max-width: 820px) 66vw, 540px" alt="" width="960" height="640" loading="lazy" decoding="async">
         <h2>${name}</h2>
       </article>
     `;
