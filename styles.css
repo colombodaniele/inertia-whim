@@ -969,8 +969,7 @@ body.is-landing-dragging .site-sections {
 
 /* Tighten portraits without changing the source files or cropping their heads. */
 .featured-photo img.gallery-image-ophelia-blue {
-  /* Deterministic color grading of the original photo; never use generated facial details. */
-  filter: grayscale(1) sepia(1) saturate(3) hue-rotate(155deg) brightness(0.85);
+  /* The approved deterministic colour edit is baked into the asset; retain its palette. */
   transform: scale(1.75);
   transform-origin: center 60%;
 }
