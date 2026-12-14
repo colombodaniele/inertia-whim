@@ -969,12 +969,14 @@ body.is-landing-dragging .site-sections {
 
 /* Tighten portraits without changing the source files or cropping their heads. */
 .featured-photo img.gallery-image-ophelia-blue {
-  transform: scale(1.3);
-  transform-origin: center 65%;
+  /* Deterministic color grading of the original photo; never use generated facial details. */
+  filter: grayscale(1) sepia(1) saturate(3) hue-rotate(155deg) brightness(0.85);
+  transform: scale(2);
+  transform-origin: center 60%;
 }
 
 .featured-photo img.gallery-image-richard {
-  transform: translateX(3.5%) scale(1.3);
+  transform: translateX(5%) scale(1.6);
   transform-origin: center top;
 }
 

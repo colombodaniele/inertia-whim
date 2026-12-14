@@ -10,7 +10,7 @@ assert.ok(gallery, 'Gallery section exists');
 for (const [member, name] of [
   ['Michal', 'IW_2026-10-24_Blue_Look_JR3A4482_V3.jpg'],
   ['Tony', 'IW_2026-10-24_Blue_Look_JR3A4554_V3.jpg'],
-  ['Ophelia', 'IW_2026-10-24_Blue_Look_JR3A4457_V3-blue.jpg'],
+  ['Ophelia', 'IW_2026-10-24_Blue_Look_JR3A4457_V3.jpg'],
   ['Richard', 'IW_2026-10-24_Blue_Look_JR3A4609_V3.jpg'],
   ['Dani', 'IW_2026-10-24_Blue_Look_JR3A4500_V3.jpg']
 ]) {
